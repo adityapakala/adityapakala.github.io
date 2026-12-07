@@ -77,3 +77,9 @@ redirect_from:
 </div>
 
 [Explore my experience]({{ '/cv/' | relative_url }}) · [Projects]({{ '/projects/' | relative_url }}) · [Gallery]({{ '/gallery/' | relative_url }})
+
+## Selected speech AI project
+
+**[Voice Agent Evals](https://github.com/adityapakala/adityapakala/tree/main/speech-ai/voice-agent-evals)** — Conversational agent evaluation, session isolation, tool validation, and structured traces. Offline baseline with reproducible test cases.
+
+[Explore all projects]({{ '/projects/' | relative_url }})
