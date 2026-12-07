@@ -26,6 +26,15 @@ permalink: /projects/
 A few AI, software, and research projects I've contributed to. Professional work is summarized at a high level.
 
 <div class="projects-list">
+
+  <article class="project-item">
+    <span class="project-eyebrow">Personal project · Conversational AI</span>
+    <h2>Voice Agent Evals</h2>
+    <p>Offline conversational evaluation baseline with validated tool calls, multi-turn state, session isolation and structured traces. Includes reproducible test cases; live speech integration is not verified.</p>
+    <div class="project-tags"><span>Python</span><span>Agent evaluation</span><span>Tool calling</span><span>Regression tests</span></div>
+    <div class="project-footer"><a href="https://github.com/adityapakala/adityapakala/tree/main/speech-ai/voice-agent-evals">View source ↗</a></div>
+  </article>
+
   <article class="project-item">
     <span class="project-eyebrow">01 / Amazon · AI systems</span>
     <h2>Reliability for multi-agent diagnosis</h2>
